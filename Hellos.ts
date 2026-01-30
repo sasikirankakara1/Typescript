@@ -1,0 +1,6 @@
+interface Sasik{
+
+
+    kiran():void
+    
+}
